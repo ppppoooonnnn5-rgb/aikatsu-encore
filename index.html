@@ -760,7 +760,6 @@ $("set").innerHTML='<option value="">弾数：すべて</option>'+sets.map(x=>`<
 $("brand").innerHTML='<option value="">ブランド：すべて</option>'+brands.map(x=>`<option ${x===vals.brand?'selected':''}>${esc(x)}</option>`).join("");
 $("grid").innerHTML=list.length?list.map(c=>`<article class="card"><div class="thumb">${c.image?`<img src="${c.image}" alt="">`:'<div class="placeholder">♡</div>'}</div><div class="info"><div class="name">${esc(c.name)}</div><div class="chips"><span class="chip">${esc(c.set)}</span><span class="chip">${esc(c.promo)}</span><span class="chip status-chip">${esc(c.status||"持ってる")}</span></div>${cardMeta(c)}${(c.status||"持ってる")==="ダブり"?`<div class="qty"><button onclick="changeQty(${c.id},-1)">−</button><b>${c.quantity||1}枚</b><button onclick="changeQty(${c.id},1)">＋</button></div>`:""}<button style="width:100%;margin-top:10px" onclick="openEdit(${c.id})">✏️ 編集</button><button style="width:100%;margin-top:6px" onclick="deleteCard(${c.id})">🗑️ 削除</button></div></div></article>`).join(""):'<div class="empty">まだカードがありません。<br>「＋ カード追加」から登録してみよう！</div>';
 }
-applyCardSize();
 function resetFilters(){["q","set","promo","type","brand","rarity","status"].forEach(id=>$(id).value="");render()}
 function esc(s){return String(s).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#039;"}[m]))}
 toggleQtyInput();
@@ -809,6 +808,7 @@ let currentView="cards";
 let smallCardMode=localStorage.getItem("aikatsu-encore-small-cards")==="1";
 function applyCardSize(){const grid=$("grid");if(grid)grid.classList.toggle("small-grid",smallCardMode);const btn=$("cardSizeToggle");if(btn)btn.textContent=smallCardMode?"🔎 通常サイズ":"🔎 小さく並べる";}
 function toggleCardSize(){smallCardMode=!smallCardMode;localStorage.setItem("aikatsu-encore-small-cards",smallCardMode?"1":"0");applyCardSize();}
+applyCardSize();
 
 function saveCoords(){localStorage.setItem("aikatsu-encore-coords-v1",JSON.stringify(coords))}
 function toggleHeader(){
