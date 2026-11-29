@@ -25,7 +25,7 @@ main{padding:20px 16px 50px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:
 .meta-icon .ico{font-size:14px}
 .card-meta{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}.coord-complete{background:#e8f7ee!important}.coord-incomplete{background:#fff1e6!important}.qty{display:inline-flex;align-items:center;gap:6px;margin-top:9px;background:#faf5f9;border:1px solid var(--line);border-radius:10px;padding:5px 7px}.qty button{padding:3px 8px;border-radius:7px;background:#eee5ec}.qty b{min-width:20px;text-align:center}.empty{padding:60px 20px;text-align:center;color:var(--muted)}
 dialog{border:0;border-radius:20px;width:min(560px,92vw);padding:0;box-shadow:0 20px 80px #0003}dialog::backdrop{background:#24152566}.modal{padding:22px}.modal h2{margin-top:0}.form{display:grid;gap:10px}.form label{font-size:12px;font-weight:800}.form input,.form select{padding:11px;border:1px solid var(--line);border-radius:11px}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.actions{display:flex;gap:8px;justify-content:flex-end;margin-top:14px;position:relative;z-index:20}.actions button{position:relative;z-index:21;touch-action:manipulation;-webkit-tap-highlight-color:transparent}.drop{border:2px dashed #dfc8d7;border-radius:14px;padding:16px;text-align:center;background:#fff9fc}.progressbar{height:8px;background:#eadfe7;border-radius:999px;overflow:hidden;margin-top:7px}.progressbar>div{height:100%;background:linear-gradient(90deg,var(--accent),#7b61ff);width:0;transition:width .15s}
-.grid.small-grid{grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:7px}.small-grid .card{border-radius:12px}.small-grid .info{padding:6px}.small-grid .name{font-size:11px;line-height:1.35;margin-bottom:4px}.small-grid .chips,.small-grid .card-meta{display:none}.small-grid .card button{font-size:10px;padding:6px 3px;margin-top:5px!important}.small-grid .qty{font-size:10px;margin-top:4px;padding:3px}.small-grid .qty button{font-size:10px;padding:2px 5px}@media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.grid.small-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.top{align-items:flex-start}.row{grid-template-columns:1fr}}
+.grid.small-grid{grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:7px}.small-grid .card{border-radius:12px}.small-grid .info{padding:6px}.small-grid .name{font-size:11px;line-height:1.35;margin-bottom:4px}.small-grid .chips,.small-grid .card-meta{display:none}.small-grid .card button{font-size:10px;padding:6px 3px;margin-top:5px!important}.small-grid .qty{font-size:10px;margin-top:4px;padding:3px}.small-grid .qty button{font-size:10px;padding:2px 5px}.grid.tiny-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.tiny-grid .card{border-radius:5px}.tiny-grid .thumb{aspect-ratio:3/4}.tiny-grid .info{padding:3px}.tiny-grid .name{font-size:8px;line-height:1.2;margin:0;word-break:break-all}.tiny-grid .chips,.tiny-grid .card-meta,.tiny-grid .qty,.tiny-grid .card button{display:none}@media(max-width:600px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.grid.small-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.grid.tiny-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:3px}.top{align-items:flex-start}.row{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -173,7 +173,7 @@ let cards=[];
 let db=null;
 let storageReady=false;
 const $=id=>document.getElementById(id);
-smallCardMode=localStorage.getItem("aikatsu-encore-small-cards")==="1";
+smallCardMode=localStorage.getItem("aikatsu-encore-small-cards")==="1"; tinyCardMode=localStorage.getItem("aikatsu-encore-small-cards")==="2";
 function openDB(){return new Promise((resolve,reject)=>{
   let settled=false;
   const finish=(fn,value)=>{if(settled)return;settled=true;clearTimeout(timer);fn(value);};
@@ -807,8 +807,9 @@ function mergeAutoCoords(){
 }
 let currentView="cards";
 var smallCardMode=false;
-function applyCardSize(){const grid=$("grid");if(grid)grid.classList.toggle("small-grid",smallCardMode);const btn=$("cardSizeToggle");if(btn)btn.textContent=smallCardMode?"🔎 通常サイズ":"🔎 小さく並べる";}
-function toggleCardSize(){smallCardMode=!smallCardMode;localStorage.setItem("aikatsu-encore-small-cards",smallCardMode?"1":"0");applyCardSize();}
+var tinyCardMode=false;
+function applyCardSize(){const grid=$("grid");if(grid){grid.classList.toggle("small-grid",smallCardMode);grid.classList.toggle("tiny-grid",tinyCardMode);}const btn=$("cardSizeToggle");if(btn)btn.textContent=tinyCardMode?"🔎 極小6枚（通常に戻す）":smallCardMode?"🔎 極小6枚":"🔎 小さく並べる";}
+function toggleCardSize(){if(!smallCardMode&&!tinyCardMode){smallCardMode=true;tinyCardMode=false;}else if(smallCardMode){smallCardMode=false;tinyCardMode=true;}else{smallCardMode=false;tinyCardMode=false;}localStorage.setItem("aikatsu-encore-small-cards",tinyCardMode?"2":smallCardMode?"1":"0");applyCardSize();}
 applyCardSize();
 
 function saveCoords(){localStorage.setItem("aikatsu-encore-coords-v1",JSON.stringify(coords))}
