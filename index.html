@@ -808,7 +808,7 @@ function mergeAutoCoords(){
 let currentView="cards";
 var smallCardMode=false;
 var tinyCardMode=false;
-function applyCardSize(){const grid=$("grid");if(grid){grid.classList.toggle("small-grid",smallCardMode);grid.classList.toggle("tiny-grid",tinyCardMode);}const btn=$("cardSizeToggle");if(btn)btn.textContent=tinyCardMode?"🔎 極小6枚（通常に戻す）":smallCardMode?"🔎 極小6枚":"🔎 小さく並べる";}
+function applyCardSize(){const grid=$("grid");if(grid){grid.classList.toggle("small-grid",smallCardMode);grid.classList.toggle("tiny-grid",tinyCardMode);}const btn=$("cardSizeToggle");if(btn)btn.textContent=tinyCardMode?"🔎 通常サイズに戻す":smallCardMode?"🔎 極小":"🔎 小さく並べる";}
 function toggleCardSize(){if(!smallCardMode&&!tinyCardMode){smallCardMode=true;tinyCardMode=false;}else if(smallCardMode){smallCardMode=false;tinyCardMode=true;}else{smallCardMode=false;tinyCardMode=false;}localStorage.setItem("aikatsu-encore-small-cards",tinyCardMode?"2":smallCardMode?"1":"0");applyCardSize();}
 applyCardSize();
 
