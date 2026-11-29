@@ -151,6 +151,20 @@ dialog{border:0;border-radius:20px;width:min(560px,92vw);padding:0;box-shadow:0 
 </div></dialog>
 
 <script>
+(function(){
+  var el=document.getElementById("storageStatus");
+  if(el) el.textContent="🔎 JavaScript起動確認中…";
+  window.addEventListener("error",function(e){
+    var box=document.getElementById("storageStatus");
+    if(box) box.textContent="⚠️ JavaScriptエラー: "+(e.message||"詳細不明")+"（"+(e.lineno||"?")+"行目）";
+  });
+  window.addEventListener("unhandledrejection",function(e){
+    var box=document.getElementById("storageStatus");
+    if(box) box.textContent="⚠️ 保存処理エラー: "+String(e.reason&&e.reason.message||e.reason||"詳細不明");
+  });
+})();
+</script>
+<script>
 const KEY="aikatsu-encore-cards-v1";
 const DB_NAME="aikatsu-encore-db-v3";
 const DB_VERSION=1;
