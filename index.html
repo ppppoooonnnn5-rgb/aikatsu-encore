@@ -173,6 +173,7 @@ let cards=[];
 let db=null;
 let storageReady=false;
 const $=id=>document.getElementById(id);
+smallCardMode=localStorage.getItem("aikatsu-encore-small-cards")==="1";
 function openDB(){return new Promise((resolve,reject)=>{
   let settled=false;
   const finish=(fn,value)=>{if(settled)return;settled=true;clearTimeout(timer);fn(value);};
@@ -805,7 +806,7 @@ function mergeAutoCoords(){
   saveCoords();
 }
 let currentView="cards";
-let smallCardMode=localStorage.getItem("aikatsu-encore-small-cards")==="1";
+var smallCardMode=false;
 function applyCardSize(){const grid=$("grid");if(grid)grid.classList.toggle("small-grid",smallCardMode);const btn=$("cardSizeToggle");if(btn)btn.textContent=smallCardMode?"🔎 通常サイズ":"🔎 小さく並べる";}
 function toggleCardSize(){smallCardMode=!smallCardMode;localStorage.setItem("aikatsu-encore-small-cards",smallCardMode?"1":"0");applyCardSize();}
 applyCardSize();
