@@ -160,10 +160,15 @@ let db=null;
 let storageReady=false;
 const $=id=>document.getElementById(id);
 function openDB(){return new Promise((resolve,reject)=>{
-  const req=indexedDB.open(DB_NAME,DB_VERSION);
+  let settled=false;
+  const finish=(fn,value)=>{if(settled)return;settled=true;clearTimeout(timer);fn(value);};
+  const timer=setTimeout(()=>finish(reject,new Error("保存データベースの起動がタイムアウトしました。ほかのタブでアプリを開いている場合は閉じてください。")),12000);
+  let req;
+  try{req=indexedDB.open(DB_NAME,DB_VERSION);}catch(e){finish(reject,e);return;}
   req.onupgradeneeded=()=>{const d=req.result;if(!d.objectStoreNames.contains(STORE)) d.createObjectStore(STORE,{keyPath:"id"});};
-  req.onsuccess=()=>{db=req.result;resolve(db)};
-  req.onerror=()=>reject(req.error||new Error("IndexedDBを開けませんでした"));
+  req.onsuccess=()=>{db=req.result;db.onversionchange=()=>db.close();finish(resolve,db);};
+  req.onerror=()=>finish(reject,req.error||new Error("IndexedDBを開けませんでした"));
+  req.onblocked=()=>finish(reject,new Error("別のタブが保存データベースを使用中です。アプリを開いている別タブを閉じてください。"));
 });}
 function idbAll(){return new Promise((resolve,reject)=>{const r=db.transaction(STORE,"readonly").objectStore(STORE).getAll();r.onsuccess=()=>resolve(r.result||[]);r.onerror=()=>reject(r.error)});}
 function idbPut(card){return new Promise((resolve,reject)=>{const r=db.transaction(STORE,"readwrite").objectStore(STORE).put(card);r.onsuccess=()=>resolve();r.onerror=()=>reject(r.error)});}
@@ -190,11 +195,11 @@ async function initStorage(){
     render();
     if($('storageStatus')) $('storageStatus').textContent=`💾 ${cards.length}枚を端末に保存中（大容量向け）`;
   }catch(err){
-    const old=localStorage.getItem(KEY);
-    cards=old?JSON.parse(old):[];
     storageReady=false;
-    render();
-    alert("大容量保存機能を開始できなかったため、従来の保存方式で動作します。\nブラウザのプライベートモードではなく通常モードで開いてください。");
+    const status=$("storageStatus");
+    if(status) status.textContent="⚠️ 保存データを読み込めませんでした。登録カード保護のため、データの移行・初期化は行っていません。";
+    console.error("保存機能の起動に失敗:",err);
+    alert("保存機能を起動できませんでした。登録カードを守るため、保存データの初期化や上書きはしていません。\n\n"+(err&&err.message?err.message:"原因を確認してください"));
   }
 }
 const OFFICIAL_FIRST_SET_CODES=['E1-01_PR','E1-02_PR','E1-03_PR','E1-04_PR','E1-05_R','E1-06_R','E1-07_R','E1-08_R','E1-09_R','E1-10_R','E1-11_R','E1-12_R','E1-13_R','E1-14_R','E1-15_R','E1-16_R','E1-17_R','E1-18_R','E1-19_R','E1-20_R','E1-21_N','E1-22_N','E1-23_N','E1-24_N','E1-25_N','E1-26_N','E1-27_N','E1-28_N','E1-29_N','E1-30_ER','E1-31_ER','E1-32_ER','E1-33_PR','E1-34_PR','E1-35_PR','E1-36_PR','E1-37_R','E1-38_R','E1-39_R','E1-40_R','E1-41_N','E1-42_N','E1-43_N','E1-44_N','E1-45_N','E1-46_N','E1-47_N','E1-48_N','E1-49_N','E1-50_ER','E1-51_PR','E1-52_PR','E1-53_R','E1-54_R','E1-55_R','E1-56_R','E1-57_R','E1-58_R','E1-59_R','E1-60_N','E1-61_N','E1-62_N','E1-63_N','E1-64_N','E1-65_N','E1-66_N','E1-67_N','E1-68_N','E1-69_N','E1-70_N','E1-71_PR','E1-72_PR','E1-73_PR','E1-74_PR','E1-75_PR','E1-76_PR','E1-77_PR','E1-78_PR','E1-79_PR','E1-80_PR','E1-81_PR','E1-82_PR','E1-83_N','E1-84_N','E1-85_N'];
