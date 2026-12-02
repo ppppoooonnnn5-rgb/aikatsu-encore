@@ -1,17 +1,16 @@
 {
-  "updatedAt": "2026-12-02T06:30:00.000Z",
+  "updatedAt": "2026-12-02T06:55:08.095061+00:00",
   "sources": [
     "https://dcd.aikatsu.com/encore/",
     "https://dcd.aikatsu.com/encore/cardlist/",
     "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
-    "https://dcd.aikatsu.com/encore/cardlist/?display=2&search=true&series=629001&sort=1",
-    "https://dcd.aikatsu.com/encore/cardlist/?display=3&search=true&series=629001&sort=1",
-    "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
-    "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901&free=EP-023_N%20EP-024_N%20EP-025_N%20EP-026_N%20EP-027_N%20EP-028_N%20EP-039_R%20EP-040_R",
-    "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
     "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629002",
+    "https://dcd.aikatsu.com/encore/cardlist/?display=2&search=true&series=629001&sort=1",
     "https://dcd.aikatsu.com/encore/cardlist/?display=2&search=true&series=629002",
-    "https://dcd.aikatsu.com/encore/cardlist/?display=3&search=true&series=629002"
+    "https://dcd.aikatsu.com/encore/cardlist/?display=3&search=true&series=629001&sort=1",
+    "https://dcd.aikatsu.com/encore/cardlist/?display=3&search=true&series=629002",
+    "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
+    "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901"
   ],
   "cards": [
     {
@@ -23,8 +22,8 @@
       "type": "キュート",
       "category": "トップス",
       "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-01_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-01_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -49,8 +48,8 @@
       "type": "キュート",
       "category": "ボトムス",
       "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-02_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-02_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -75,8 +74,8 @@
       "type": "キュート",
       "category": "シューズ",
       "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-03_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-03_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -101,8 +100,8 @@
       "type": "キュート",
       "category": "アクセサリー",
       "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-04_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-04_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -128,7 +127,7 @@
       "category": "トップス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-05_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -141,7 +140,7 @@
       "category": "ボトムス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-06_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -154,7 +153,7 @@
       "category": "シューズ",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-07_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -167,7 +166,7 @@
       "category": "アクセサリー",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-08_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -180,7 +179,7 @@
       "category": "トップス＆ボトムス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-09_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -193,7 +192,7 @@
       "category": "トップス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-10_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -206,7 +205,7 @@
       "category": "ボトムス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-11_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -219,7 +218,7 @@
       "category": "シューズ",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-12_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -232,7 +231,7 @@
       "category": "トップス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-13_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -245,7 +244,7 @@
       "category": "ボトムス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-14_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -258,7 +257,7 @@
       "category": "シューズ",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-15_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -271,7 +270,7 @@
       "category": "アクセサリー",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-16_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -284,7 +283,7 @@
       "category": "トップス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-17_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -297,7 +296,7 @@
       "category": "ボトムス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-18_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -310,7 +309,7 @@
       "category": "シューズ",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-19_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -323,7 +322,7 @@
       "category": "アクセサリー",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-20_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -336,7 +335,7 @@
       "category": "トップス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-21_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -349,7 +348,7 @@
       "category": "ボトムス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-22_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -362,7 +361,7 @@
       "category": "シューズ",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-23_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -375,7 +374,7 @@
       "category": "トップス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-24_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -388,7 +387,7 @@
       "category": "ボトムス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-25_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -401,7 +400,7 @@
       "category": "シューズ",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-26_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -414,7 +413,7 @@
       "category": "トップス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-27_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -427,7 +426,7 @@
       "category": "ボトムス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-28_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -440,7 +439,7 @@
       "category": "シューズ",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-29_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -452,8 +451,8 @@
       "type": "キュート",
       "category": "フルコーデ",
       "rarity": "アンコールレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-30_ER.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-30_ER_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -478,8 +477,8 @@
       "type": "キュート",
       "category": "フルコーデ",
       "rarity": "アンコールレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-31_ER.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-31_ER_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -504,8 +503,8 @@
       "type": "キュート",
       "category": "フルコーデ",
       "rarity": "アンコールレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-32_ER.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-32_ER_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -530,8 +529,8 @@
       "type": "クール",
       "category": "トップス",
       "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-33_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-33_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -556,8 +555,8 @@
       "type": "クール",
       "category": "ボトムス",
       "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-34_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-34_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -582,8 +581,8 @@
       "type": "クール",
       "category": "シューズ",
       "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-35_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-35_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -608,8 +607,8 @@
       "type": "クール",
       "category": "アクセサリー",
       "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-36_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-36_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -635,7 +634,7 @@
       "category": "トップス＆ボトムス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-37_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -648,7 +647,7 @@
       "category": "トップス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-38_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -661,7 +660,7 @@
       "category": "ボトムス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-39_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -674,7 +673,7 @@
       "category": "シューズ",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-40_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -687,7 +686,7 @@
       "category": "トップス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-41_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -700,7 +699,7 @@
       "category": "ボトムス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-42_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -713,7 +712,7 @@
       "category": "シューズ",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-43_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -726,7 +725,7 @@
       "category": "トップス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-44_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -739,7 +738,7 @@
       "category": "ボトムス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-45_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -752,7 +751,7 @@
       "category": "シューズ",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-46_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -765,7 +764,7 @@
       "category": "トップス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-47_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -778,7 +777,7 @@
       "category": "ボトムス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-48_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -791,7 +790,7 @@
       "category": "シューズ",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-49_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -803,8 +802,8 @@
       "type": "クール",
       "category": "フルコーデ",
       "rarity": "アンコールレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-50_ER.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-50_ER_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -830,7 +829,7 @@
       "category": "トップス＆ボトムス",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-51_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -843,7 +842,7 @@
       "category": "シューズ",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-52_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -856,7 +855,7 @@
       "category": "トップス＆ボトムス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-53_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -869,7 +868,7 @@
       "category": "シューズ",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-54_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -882,7 +881,7 @@
       "category": "トップス＆ボトムス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-55_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -895,7 +894,7 @@
       "category": "シューズ",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-56_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -908,7 +907,7 @@
       "category": "トップス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-57_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -921,7 +920,7 @@
       "category": "ボトムス",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-58_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -934,7 +933,7 @@
       "category": "アクセサリー",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-59_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -947,7 +946,7 @@
       "category": "トップス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-60_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -960,7 +959,7 @@
       "category": "ボトムス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-61_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -973,7 +972,7 @@
       "category": "シューズ",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-62_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -986,7 +985,7 @@
       "category": "トップス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-63_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -999,7 +998,7 @@
       "category": "ボトムス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-64_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1012,7 +1011,7 @@
       "category": "トップス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-65_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1025,7 +1024,7 @@
       "category": "ボトムス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-66_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1038,7 +1037,7 @@
       "category": "シューズ",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-67_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1051,7 +1050,7 @@
       "category": "トップス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-68_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1064,7 +1063,7 @@
       "category": "ボトムス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-69_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1077,7 +1076,7 @@
       "category": "シューズ",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-70_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1090,7 +1089,7 @@
       "category": "トップス",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-71_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1103,7 +1102,7 @@
       "category": "ボトムス",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-72_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1116,7 +1115,7 @@
       "category": "シューズ",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-73_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1129,7 +1128,7 @@
       "category": "アクセサリー",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-74_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1142,7 +1141,7 @@
       "category": "トップス",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-75_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1155,7 +1154,7 @@
       "category": "ボトムス",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-76_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1168,7 +1167,7 @@
       "category": "シューズ",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-77_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1181,7 +1180,7 @@
       "category": "アクセサリー",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-78_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1194,7 +1193,7 @@
       "category": "トップス",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-79_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1207,7 +1206,7 @@
       "category": "ボトムス",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-80_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1220,7 +1219,7 @@
       "category": "シューズ",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-81_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1233,7 +1232,7 @@
       "category": "アクセサリー",
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-82_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1246,7 +1245,7 @@
       "category": "トップス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-83_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1259,7 +1258,7 @@
       "category": "ボトムス",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-84_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
       "metadataSource": "index.html"
     },
     {
@@ -1272,6 +1271,331 @@
       "category": "シューズ",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E1-85_N.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=1&search=true&series=629001&sort=1",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-04_R",
+      "name": "スイートノスタルジックシャツ",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "エンジェリーシュガー",
+      "type": "キュート",
+      "category": "トップス",
+      "rarity": "レア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-04_R.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-05_R",
+      "name": "スイートノスタルジックスカート",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "エンジェリーシュガー",
+      "type": "キュート",
+      "category": "ボトムス",
+      "rarity": "レア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-05_R.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-06_R",
+      "name": "スイートノスタルジックシューズ",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "エンジェリーシュガー",
+      "type": "キュート",
+      "category": "シューズ",
+      "rarity": "レア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-06_R.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-07_R",
+      "name": "スイートノスタルジックリボン",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "エンジェリーシュガー",
+      "type": "キュート",
+      "category": "アクセサリー",
+      "rarity": "レア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-07_R.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-11_R",
+      "name": "レジェンダリーチェックセットアップ",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ノーブランド",
+      "type": "キュート",
+      "category": "トップス＆ボトムス",
+      "rarity": "レア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-11_R.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-12_R",
+      "name": "レジェンダリーチェックローファー",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ノーブランド",
+      "type": "キュート",
+      "category": "シューズ",
+      "rarity": "レア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-12_R.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-40_ER",
+      "name": "ノーブルリリィセレス",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ロリゴシック",
+      "type": "クール",
+      "category": "フルコーデ",
+      "rarity": "アンコールレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-40_ER_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?display=2&search=true&series=629002",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-40_ER_P1",
+      "name": "ノーブルリリィセレス（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "ロリゴシック",
+      "type": "クール",
+      "category": "フルコーデ",
+      "rarity": "アンコールレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-40_ER_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-42_PR",
+      "name": "ローズボンボントップス",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "スパイシーアゲハ",
+      "type": "セクシー",
+      "category": "トップス",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-42_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-43_PR",
+      "name": "ローズボンボンスカート",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "スパイシーアゲハ",
+      "type": "セクシー",
+      "category": "ボトムス",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-43_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-44_PR",
+      "name": "ローズボンボンブーツ",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "スパイシーアゲハ",
+      "type": "セクシー",
+      "category": "シューズ",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-44_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-45_PR",
+      "name": "ローズボンボンヘアコサージュ",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "スパイシーアゲハ",
+      "type": "セクシー",
+      "category": "アクセサリー",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-45_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-46_PR",
+      "name": "たまごっちプラネットショルダー",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ノーブランド",
+      "type": "ポップ",
+      "category": "トップス",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-46_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-47_PR",
+      "name": "たまごっちプラネットスカート",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ノーブランド",
+      "type": "ポップ",
+      "category": "ボトムス",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-47_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-48_PR",
+      "name": "たまごっちプラネットシューズ",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ノーブランド",
+      "type": "ポップ",
+      "category": "シューズ",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-48_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-58_N",
+      "name": "ジングルベルのラブリーサンタート",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ノーブランド",
+      "type": "キュート",
+      "category": "トップス＆ボトムス",
+      "rarity": "ノーマル",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-58_N.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-59_N",
+      "name": "ジングルベルのラブリーサンタブーツ",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ノーブランド",
+      "type": "キュート",
+      "category": "シューズ",
+      "rarity": "ノーマル",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-59_N.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-60_N",
+      "name": "ジングルベルのラブリーサンタ帽",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ノーブランド",
+      "type": "キュート",
+      "category": "アクセサリー",
+      "rarity": "ノーマル",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-60_N.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-66_PR",
+      "name": "トロピカルバスケットワンショルダー",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ハッピーレインボー",
+      "type": "ポップ",
+      "category": "トップス",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-66_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-67_PR",
+      "name": "トロピカルバスケットスカート",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ハッピーレインボー",
+      "type": "ポップ",
+      "category": "ボトムス",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-67_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-68_PR",
+      "name": "トロピカルバスケットシューズ",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ハッピーレインボー",
+      "type": "ポップ",
+      "category": "シューズ",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-68_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-69_PR",
+      "name": "トロピカルバスケットカチューシャ",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ハッピーレインボー",
+      "type": "ポップ",
+      "category": "アクセサリー",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-69_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-70_PR",
+      "name": "たまごっちランドワンピース",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ノーブランド",
+      "type": "ポップ",
+      "category": "トップス＆ボトムス",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-70_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-71_PR",
+      "name": "たまごっちランドブーツ",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ノーブランド",
+      "type": "ポップ",
+      "category": "シューズ",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-71_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-72_PR",
+      "name": "たまごっちパラダイスカチューシャ",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "ノーブランド",
+      "type": "ポップ",
+      "category": "アクセサリー",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-72_PR.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
       "metadataSource": "index.html"
     },
@@ -1571,7 +1895,7 @@
       "category": "未設定",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-023_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
       "metadataSource": "manual-name"
     },
     {
@@ -1584,7 +1908,7 @@
       "category": "未設定",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-024_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
       "metadataSource": "manual-name"
     },
     {
@@ -1597,7 +1921,7 @@
       "category": "未設定",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-025_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
       "metadataSource": "manual-name"
     },
     {
@@ -1610,7 +1934,7 @@
       "category": "未設定",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-026_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
       "metadataSource": "manual-name"
     },
     {
@@ -1623,7 +1947,7 @@
       "category": "未設定",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-027_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
       "metadataSource": "manual-name"
     },
     {
@@ -1636,7 +1960,7 @@
       "category": "未設定",
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-028_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
       "metadataSource": "manual-name"
     },
     {
@@ -1779,7 +2103,7 @@
       "category": "未設定",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-039_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
       "metadataSource": "manual-name"
     },
     {
@@ -1792,8 +2116,21 @@
       "category": "未設定",
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-040_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
       "metadataSource": "manual-name"
+    },
+    {
+      "code": "EP-041_R",
+      "name": "しめョンーay295シ靖国           Oy",
+      "set": "第1弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "レア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-041_R.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
+      "metadataSource": "OCR"
     },
     {
       "code": "EP-042_PR",
@@ -1807,318 +2144,6 @@
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-042_PR.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
       "metadataSource": "manual-name"
-    },
-    {
-      "code": "E2-04_R",
-      "name": "スイートノスタルジックシャツ",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "エンジェリーシュガー",
-      "type": "キュート",
-      "category": "トップス",
-      "rarity": "レア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-04_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-05_R",
-      "name": "スイートノスタルジックスカート",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "エンジェリーシュガー",
-      "type": "キュート",
-      "category": "ボトムス",
-      "rarity": "レア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-05_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-06_R",
-      "name": "スイートノスタルジックシューズ",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "エンジェリーシュガー",
-      "type": "キュート",
-      "category": "シューズ",
-      "rarity": "レア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-06_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-07_R",
-      "name": "スイートノスタルジックリボン",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "エンジェリーシュガー",
-      "type": "キュート",
-      "category": "アクセサリー",
-      "rarity": "レア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-07_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-11_R",
-      "name": "レジェンダリーチェックセットアップ",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ノーブランド",
-      "type": "キュート",
-      "category": "トップス＆ボトムス",
-      "rarity": "レア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-11_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-12_R",
-      "name": "レジェンダリーチェックローファー",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ノーブランド",
-      "type": "キュート",
-      "category": "シューズ",
-      "rarity": "レア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-12_R.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-40_ER",
-      "name": "ノーブルリリィセレス",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ロリゴシック",
-      "type": "クール",
-      "category": "フルコーデ",
-      "rarity": "アンコールレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-40_ER.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-42_PR",
-      "name": "ローズボンボントップス",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "スパイシーアゲハ",
-      "type": "セクシー",
-      "category": "トップス",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-42_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-43_PR",
-      "name": "ローズボンボンスカート",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "スパイシーアゲハ",
-      "type": "セクシー",
-      "category": "ボトムス",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-43_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-44_PR",
-      "name": "ローズボンボンブーツ",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "スパイシーアゲハ",
-      "type": "セクシー",
-      "category": "シューズ",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-44_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-45_PR",
-      "name": "ローズボンボンヘアコサージュ",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "スパイシーアゲハ",
-      "type": "セクシー",
-      "category": "アクセサリー",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-45_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-46_PR",
-      "name": "たまごっちプラネットショルダー",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ノーブランド",
-      "type": "ポップ",
-      "category": "トップス",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-46_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-47_PR",
-      "name": "たまごっちプラネットスカート",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ノーブランド",
-      "type": "ポップ",
-      "category": "ボトムス",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-47_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-48_PR",
-      "name": "たまごっちプラネットシューズ",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ノーブランド",
-      "type": "ポップ",
-      "category": "シューズ",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-48_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-58_N",
-      "name": "ジングルベルのラブリーサンタート",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ノーブランド",
-      "type": "キュート",
-      "category": "トップス＆ボトムス",
-      "rarity": "ノーマル",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-58_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-59_N",
-      "name": "ジングルベルのラブリーサンタブーツ",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ノーブランド",
-      "type": "キュート",
-      "category": "シューズ",
-      "rarity": "ノーマル",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-59_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-60_N",
-      "name": "ジングルベルのラブリーサンタ帽",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ノーブランド",
-      "type": "キュート",
-      "category": "アクセサリー",
-      "rarity": "ノーマル",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-60_N.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-66_PR",
-      "name": "トロピカルバスケットワンショルダー",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ハッピーレインボー",
-      "type": "ポップ",
-      "category": "トップス",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-66_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-67_PR",
-      "name": "トロピカルバスケットスカート",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ハッピーレインボー",
-      "type": "ポップ",
-      "category": "ボトムス",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-67_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-68_PR",
-      "name": "トロピカルバスケットシューズ",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ハッピーレインボー",
-      "type": "ポップ",
-      "category": "シューズ",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-68_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-69_PR",
-      "name": "トロピカルバスケットカチューシャ",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ハッピーレインボー",
-      "type": "ポップ",
-      "category": "アクセサリー",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-69_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-70_PR",
-      "name": "たまごっちランドワンピース",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ノーブランド",
-      "type": "ポップ",
-      "category": "トップス＆ボトムス",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-70_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-71_PR",
-      "name": "たまごっちランドブーツ",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ノーブランド",
-      "type": "ポップ",
-      "category": "シューズ",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-71_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
-    },
-    {
-      "code": "E2-72_PR",
-      "name": "たまごっちパラダイスカチューシャ",
-      "set": "第2弾",
-      "parallel": false,
-      "brand": "ノーブランド",
-      "type": "ポップ",
-      "category": "アクセサリー",
-      "rarity": "プレミアムレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-72_PR.webp",
-      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
-      "metadataSource": "official-card-list"
     }
   ]
 }
