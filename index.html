@@ -931,7 +931,7 @@ async function removeNonOfficialCards(){
       return;
     }
     const names=targets.map(c=>"・"+(c.name||"名称未設定")+(c.code?" ["+c.code+"]":" [カード番号なし]")).join("\n");
-    const ok=confirm("公式カード一覧（"+officialCodes.size+"種類）にないカードが "+targets.length+"枚 見つかりました。\\n\\n"+names+"\\n\\nこのカードを端末の保存データから削除します。所持状況・枚数も削除され、元に戻せません。先にバックアップを取ってください。\\n\\n削除してよいですか？");
+    const ok=confirm("公式カード一覧（"+officialCodes.size+"種類）にないカードが "+targets.length+"枚 見つかりました。\n\n"+names+"\n\nこのカードを端末の保存データから削除します。所持状況・枚数も削除され、元に戻せません。先にバックアップを取ってください。\n\n削除してよいですか？");
     if(!ok) return;
     const tx=db.transaction(STORE,"readwrite");
     const store=tx.objectStore(STORE);
@@ -949,9 +949,9 @@ async function removeNonOfficialCards(){
     renderCoords();
     const status=$("storageStatus");
     if(status) status.textContent="💾 "+cards.length+"枚を端末に保存中（大容量向け）";
-    alert(targets.length+"枚を削除しました。\\n残り："+cards.length+"枚");
+    alert(targets.length+"枚を削除しました。\n残り："+cards.length+"枚");
   }catch(err){
-    alert("公式外カードの確認・削除に失敗しました。カードデータは変更していません。\\n\\n"+(err&&err.message?err.message:String(err)));
+    alert("公式外カードの確認・削除に失敗しました。カードデータは変更していません。\n\n"+(err&&err.message?err.message:String(err)));
   }
 }
 async function syncOfficialCards(){
