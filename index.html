@@ -33,7 +33,7 @@ dialog{border:0;border-radius:20px;width:min(560px,92vw);padding:0;box-shadow:0 
 <div class="top"><div class="logo">Aikatsu <span>Encore</span> Card Manager <small style="font-size:10px;opacity:.55">確認版 v18</small></div><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button onclick="backupDlg.showModal()">⬇️ バックアップ</button><button onclick="openRestore()">⬆️ 復元</button><button class="primary" onclick="openAdd()">＋ カード追加</button><button onclick="openOfficialImport()">🌟 公式1弾を一括登録</button><button class="primary" onclick="applyOfficialMetadata()">✨ 公式データを反映</button><button onclick="createCoordsForExistingCards()">🧩 既存カードをコーデ化</button></div></div>
 <div class="search"><input id="q" placeholder="カード名・ブランド・弾数などで検索…" oninput="render()"><button onclick="resetFilters()">リセット</button></div>
 <div style="margin-top:8px;font-size:11px;color:var(--muted)">保存版 v5</div><div id="storageStatus" style="margin-top:8px;font-size:12px;color:var(--muted)">💾 保存方式を準備中…</div>
-<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button id="cardsTab" class="primary" onclick="showView('cards')">カード一覧</button><button id="secondTab" onclick="showView('second')">第2弾</button><button id="parallelTab" onclick="showView('parallel')">パラレル一覧</button><button id="coordsTab" onclick="showView('coords')">コーデ一覧</button><button onclick="toggleHeader()">⌃ 縮める</button><button id="cardSizeToggle" onclick="toggleCardSize()">🔎 小さく並べる</button></div>
+<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button id="cardsTab" class="primary" onclick="showView('cards')">第1弾通常</button><button id="firstParallelTab" onclick="showView('firstParallel')">第1弾パラレル</button><button id="secondTab" onclick="showView('second')">第2弾</button><button id="parallelTab" onclick="showView('parallel')">パラレル一覧</button><button id="coordsTab" onclick="showView('coords')">コーデ一覧</button><button onclick="toggleHeader()">⌃ 縮める</button><button id="cardSizeToggle" onclick="toggleCardSize()">🔎 小さく並べる</button></div>
 </div></header>
 <main class="wrap">
 <div class="stats"><div class="stat">登録 <b id="count">0</b> 枚</div><div class="stat">表示 <b id="shown">0</b> 枚</div></div>
@@ -754,7 +754,7 @@ function render(){
 const q=$("q").value.toLowerCase(); const vals={set:$("set").value,promo:$("promo").value,type:$("type").value,brand:$("brand").value,rarity:$("rarity").value,status:$("status").value};
 cards.forEach(c=>{if(!c.status)c.status="持ってる";if(!c.quantity)c.quantity=1});
 let list=cards.filter(c=>(!q||Object.values(c).join(" ").toLowerCase().includes(q))&&Object.entries(vals).every(([k,v])=>!v||c[k]===v));
-list=list.filter(c=>currentView==="parallel"?isParallelCard(c):currentView==="second"?(c.set==="第2弾"&&!isParallelCard(c)):!isParallelCard(c));
+list=list.filter(c=>currentView==="parallel"?isParallelCard(c):currentView==="firstParallel"?(c.set==="第1弾（パラレル）"&&isParallelCard(c)):currentView==="second"?(c.set==="第2弾"&&!isParallelCard(c)):!isParallelCard(c));
 const pg=$("parallelCount"); if(pg) pg.textContent=cards.filter(isParallelCard).length; const s2=$("secondCount"); if(s2) s2.textContent=cards.filter(c=>c.set==="第2弾"&&!isParallelCard(c)).length;
 $("count").textContent=cards.length;$("shown").textContent=list.length;
 const sets=[...new Set(cards.map(c=>c.set).filter(x=>x!=="第1弾（パラレル）"))].sort(), brands=[...new Set(cards.map(c=>c.brand))].sort();
@@ -824,8 +824,9 @@ function toggleHeader(){
   else if(grid.parentElement!==document.querySelector("main")) document.querySelector("main").appendChild(grid);
   $("coordsView").style.display=view==="coords"?"block":"none";
   $("parallelView").style.display=view==="parallel"?"block":"none";
-  document.querySelector("main").style.display=view==="cards"?"block":"none";
+  document.querySelector("main").style.display=["cards","second","firstParallel"].includes(view)?"block":"none";
   $("cardsTab").className=view==="cards"?"primary":"";
+  $("firstParallelTab").className=view==="firstParallel"?"primary":"";
   $("parallelTab").className=view==="parallel"?"primary":""; $("secondTab").className=view==="second"?"primary":"";
   $("coordsTab").className=view==="coords"?"primary":"";
   if(view==="coords") renderCoords();
