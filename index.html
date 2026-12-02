@@ -754,7 +754,7 @@ function render(){
 const q=$("q").value.toLowerCase(); const vals={set:$("set").value,promo:$("promo").value,type:$("type").value,brand:$("brand").value,rarity:$("rarity").value,status:$("status").value};
 cards.forEach(c=>{if(!c.status)c.status="持ってる";if(!c.quantity)c.quantity=1});
 let list=cards.filter(c=>(!q||Object.values(c).join(" ").toLowerCase().includes(q))&&Object.entries(vals).every(([k,v])=>!v||c[k]===v));
-list=list.filter(c=>currentView==="firstParallel"?(c.set==="第1弾（パラレル）"&&isParallelCard(c)):currentView==="second"?(c.set==="第2弾"&&!isParallelCard(c)):currentView==="secondParallel"?(c.set==="第2弾（パラレル）"&&isParallelCard(c)):c.set==="第1弾"&&!isParallelCard(c));
+// 弾数の分類は上のプルダウン（vals.set）だけで絞り込む。タブ状態で固定しない。
 const pg=$("parallelCount"); if(pg) pg.textContent=cards.filter(isParallelCard).length; const s2=$("secondCount"); if(s2) s2.textContent=cards.filter(c=>c.set==="第2弾"&&!isParallelCard(c)).length;
 $("count").textContent=cards.length;$("shown").textContent=list.length;
 const sets=[["第1弾","第1弾通常"],["第1弾（パラレル）","第1弾パラレル"],["第2弾","第2弾通常"],["第2弾（パラレル）","第2弾パラレル"]], brands=[...new Set(cards.map(c=>c.brand))].sort();
