@@ -1046,6 +1046,37 @@ async function syncOfficialCards(){
       added++;
     }
 
+    // ノーブルリリィセレス：通常コードの旧レコードをパラレル版へ統合（二重表示防止）
+    const nobleNormal=cards.find(card=>String(card.code)==="E2-40_ER");
+    const nobleParallel=cards.find(card=>String(card.code)==="E2-40_ER_P1");
+    if(nobleNormal&&nobleParallel){
+      const ownedStatuses=["持ってる","ダブり"];
+      if(ownedStatuses.includes(nobleNormal.status)&&!ownedStatuses.includes(nobleParallel.status)){
+        nobleParallel.status=nobleNormal.status;
+      }
+      nobleParallel.quantity=Math.max(1,Number(nobleNormal.quantity)||1,Number(nobleParallel.quantity)||1);
+      nobleParallel.name="ノーブルリリィセレス（パラレル）";
+      nobleParallel.set="第2弾（パラレル）";
+      nobleParallel.parallel=true;
+      nobleParallel.image=OFFICIAL_CARD_IMAGE_BASE+"E2-40_ER_p1.webp";
+      await idbPut(nobleParallel);
+      const tx=db.transaction(STORE,"readwrite");
+      tx.objectStore(STORE).delete(nobleNormal.id);
+      await new Promise((resolve,reject)=>{
+        tx.oncomplete=resolve;
+        tx.onerror=()=>reject(tx.error||new Error("重複カードの統合に失敗しました"));
+        tx.onabort=()=>reject(tx.error||new Error("重複カードの統合が中断されました"));
+      });
+      cards=cards.filter(card=>card.id!==nobleNormal.id);
+      coords=coords.map(coord=>{
+        const copy={...coord};
+        ["top","bottom","shoes","acc"].forEach(slot=>{if(copy[slot]===nobleNormal.id)copy[slot]=nobleParallel.id;});
+        return copy;
+      });
+      saveCoords();
+      console.log("ノーブルリリィセレスの重複レコードをパラレル版へ統合しました");
+    }
+
     // 公式一覧に存在しないカードを端末の保存データから自動削除
     const obsolete=cards.filter(card=>!card.code||!officialCodes.has(String(card.code)));
     if(obsolete.length){
