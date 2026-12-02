@@ -938,25 +938,26 @@ async function syncOfficialCards(){
         (typeof c.image==="string" && c.image.split("?")[0].endsWith(officialImageSuffix))
       );
       if(existingIndex>=0){
+        const existing=cards[existingIndex];
+        const meta=OFFICIAL_CARD_META[code]||PROMO_CARD_META[code];
+        // 公式コードが一致する登録済みカードは、個人の所持状況・枚数・画像を残して分類だけ同期
+        const updated={
+          ...existing,
+          code:existing.code||code,
+          parallel:!!item.parallel,
+          set:item.set||existing.set
+        };
+        // 公式メタデータ由来のカードだけ、名称や属性も公式情報で更新
         if(item.metadataSource==="manual"||item.metadataSource==="manual-name"||item.metadataSource==="index.html"){
-          const existing=cards[existingIndex];
-          const meta=OFFICIAL_CARD_META[code]||PROMO_CARD_META[code];
-          const updated={
-            ...existing,
-            code:code,
-            name:item.name||meta?.[0]||existing.name||code,
-            parallel:!!item.parallel || isParallelCard(existing),
-            set:item.set||existing.set,
-            type:item.type||meta?.[2]||existing.type||"なし",
-            brand:item.brand||meta?.[1]||existing.brand||"未設定",
-            category:item.category||meta?.[3]||existing.category||"トップス",
-            rarity:item.rarity||meta?.[4]||existing.rarity,
-            image:item.image||existing.image||OFFICIAL_CARD_IMAGE_BASE+code+".webp"
-          };
-          await idbPut(updated);
-          cards[existingIndex]=updated;
-          updatedCount++;
+          updated.name=item.name||meta?.[0]||existing.name||code;
+          updated.type=item.type||meta?.[2]||existing.type||"なし";
+          updated.brand=item.brand||meta?.[1]||existing.brand||"未設定";
+          updated.category=item.category||meta?.[3]||existing.category||"トップス";
+          updated.rarity=item.rarity||meta?.[4]||existing.rarity;
         }
+        await idbPut(updated);
+        cards[existingIndex]=updated;
+        updatedCount++;
         continue;
       }
 
