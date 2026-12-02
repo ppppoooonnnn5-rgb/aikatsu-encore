@@ -33,7 +33,7 @@ dialog{border:0;border-radius:20px;width:min(560px,92vw);padding:0;box-shadow:0 
 <div class="top"><div class="logo">Aikatsu <span>Encore</span> Card Manager <small style="font-size:10px;opacity:.55">確認版 v18</small></div><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button onclick="backupDlg.showModal()">⬇️ バックアップ</button><button onclick="openRestore()">⬆️ 復元</button><button class="primary" onclick="openAdd()">＋ カード追加</button><button onclick="openOfficialImport()">🌟 公式1弾を一括登録</button><button class="primary" onclick="applyOfficialMetadata()">✨ 公式データを反映</button><button onclick="createCoordsForExistingCards()">🧩 既存カードをコーデ化</button></div></div>
 <div class="search"><input id="q" placeholder="カード名・ブランド・弾数などで検索…" oninput="render()"><button onclick="resetFilters()">リセット</button></div>
 <div style="margin-top:8px;font-size:11px;color:var(--muted)">保存版 v5</div><div id="storageStatus" style="margin-top:8px;font-size:12px;color:var(--muted)">💾 保存方式を準備中…</div>
-<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button id="normalTab" class="primary" onclick="showView('normal')">通常一覧</button><button id="parallelTab" onclick="showView('parallel')">パラレル一覧</button><button id="coordsTab" onclick="showView('coords')">コーデ一覧</button><button onclick="toggleHeader()">⌃ 縮める</button><button id="cardSizeToggle" onclick="toggleCardSize()">🔎 小さく並べる</button></div>
+<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button id="normalTab" class="primary" onclick="showView('normal')">通常一覧</button><button id="parallelTab" onclick="showView('parallel')">パラレル一覧</button><button id="coordsTab" onclick="showView('coords')">コーデ一覧</button><button onclick="toggleHeader()">⌃ 縮める</button><button id="cardSizeToggle" onclick="toggleCardSize()">🔎 小さく並べる</button><button onclick="removeNonOfficialCards()">🧹 公式外カードを削除</button></div>
 </div></header>
 <main class="wrap">
 <div class="stats"><div class="stat">登録 <b id="count">0</b> 枚</div><div class="stat">表示 <b id="shown">0</b> 枚</div></div>
@@ -913,6 +913,46 @@ function openCoordDetail(id){
  }
  $("coordDetailBody").innerHTML=body;
  $("coordDetailDlg").showModal();
+}
+async function removeNonOfficialCards(){
+  if(!storageReady){
+    alert("保存データの読み込みが完了していません。少し待ってから再度お試しください。");
+    return;
+  }
+  try{
+    const res=await fetch("./official-cards.json?"+Date.now());
+    if(!res.ok) throw new Error("公式カード一覧を読み込めませんでした");
+    const data=await res.json();
+    if(!Array.isArray(data.cards)||!data.cards.length) throw new Error("公式カード一覧が空のため、安全のため中止しました");
+    const officialCodes=new Set(data.cards.map(x=>String(x.code||"")).filter(Boolean));
+    const targets=cards.filter(c=>!c.code||!officialCodes.has(String(c.code)));
+    if(!targets.length){
+      alert("削除対象はありませんでした。登録カードはすべて現在の公式カード一覧に含まれています。");
+      return;
+    }
+    const names=targets.map(c=>"・"+(c.name||"名称未設定")+(c.code?" ["+c.code+"]":" [カード番号なし]")).join("\\n");
+    const ok=confirm("公式カード一覧（"+officialCodes.size+"種類）にないカードが "+targets.length+"枚 見つかりました。\\n\\n"+names+"\\n\\nこのカードを端末の保存データから削除します。所持状況・枚数も削除され、元に戻せません。先にバックアップを取ってください。\\n\\n削除してよいですか？");
+    if(!ok) return;
+    const tx=db.transaction(STORE,"readwrite");
+    const store=tx.objectStore(STORE);
+    targets.forEach(c=>store.delete(c.id));
+    await new Promise((resolve,reject)=>{
+      tx.oncomplete=resolve;
+      tx.onerror=()=>reject(tx.error||new Error("削除に失敗しました"));
+      tx.onabort=()=>reject(tx.error||new Error("削除が中断されました"));
+    });
+    const removedIds=new Set(targets.map(c=>c.id));
+    cards=cards.filter(c=>!removedIds.has(c.id));
+    coords=coords.filter(c=>!["top","bottom","shoes","acc"].some(slot=>removedIds.has(c[slot])));
+    saveCoords();
+    render();
+    renderCoords();
+    const status=$("storageStatus");
+    if(status) status.textContent="💾 "+cards.length+"枚を端末に保存中（大容量向け）";
+    alert(targets.length+"枚を削除しました。\\n残り："+cards.length+"枚");
+  }catch(err){
+    alert("公式外カードの確認・削除に失敗しました。カードデータは変更していません。\\n\\n"+(err&&err.message?err.message:String(err)));
+  }
 }
 async function syncOfficialCards(){
   try{
