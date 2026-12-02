@@ -176,11 +176,18 @@ jobs:
                               continue
                           base_code = code_match.group(1)
                           normal_image = IMAGE_BASE + base_code + ".webp"
-                          if image_url.split("?")[0].rstrip("/") == normal_image:
-                              continue
                           if "card/" not in image_url:
                               continue
-                          if any(marker in image_url.lower() for marker in ["parallel", "_p.", "_p_", "-p.", "-p_", "/p/"]):
+                          is_parallel_image = any(marker in image_url.lower() for marker in ["parallel", "_p.", "_p_", "-p.", "-p_", "/p/"])
+                          if not is_parallel_image:
+                              cards.setdefault(base_code, {
+                                  "code": base_code,
+                                  "source": url
+                              })["image"] = image_url
+                              continue
+                          if image_url.split("?")[0].rstrip("/") == normal_image:
+                              continue
+                          if is_parallel_image:
                               parallel_code = base_code + "_P"
                               cards[parallel_code] = {
                                   "code": parallel_code,
