@@ -173,7 +173,7 @@ jobs:
                               continue
                           image_url = urljoin(url, image_url.split()[0])
                           # 裏面画像（_b.webp）はカード画像として採用しない
-                          if re.search(r"_b\\.(?:webp|png|jpe?g)(?:[?#]|$)", image_url, re.IGNORECASE):
+                          if re.search(r"_b\.(?:webp|png|jpe?g)(?:[?#]|$)", image_url, re.IGNORECASE):
                               continue
                           code_match = re.search(
                               r'((?:E\d+-\d+|EP-\d+)_(?:PR|ER|R|N))',
