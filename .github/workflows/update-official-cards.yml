@@ -172,6 +172,9 @@ jobs:
                           if not image_url:
                               continue
                           image_url = urljoin(url, image_url.split()[0])
+                          # 裏面画像（_b.webp）はカード画像として採用しない
+                          if re.search(r"_b\\.(?:webp|png|jpe?g)(?:[?#]|$)", image_url, re.IGNORECASE):
+                              continue
                           code_match = re.search(
                               r'((?:E\d+-\d+|EP-\d+)_(?:PR|ER|R|N))',
                               image_url,
@@ -576,7 +579,7 @@ jobs:
                   item = {
                       "code": code,
                       "name": meta["name"] + ("（パラレル）" if is_parallel else ""),
-                      "set": "第1弾（パラレル）" if is_parallel else "第1弾",
+                      "set": set_name + "（パラレル）" if is_parallel else set_name,
                       "parallel": is_parallel,
                       "brand": meta["brand"],
                       "type": meta["type"],
