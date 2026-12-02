@@ -641,7 +641,7 @@ jobs:
 
           for item in output_cards:
               if item.get("code") == "E2-40_ER":
-                  item["name"] = "ノーブルリリィセレス（パラレル）"
+                  item["name"] = "ノーブルリリィセレス"
                   item["set"] = "第2弾（パラレル）"
                   item["parallel"] = True
                   item["image"] = IMAGE_BASE + "E2-40_ER_p1.webp"
