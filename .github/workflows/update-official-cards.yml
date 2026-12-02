@@ -93,7 +93,12 @@ jobs:
               BASE + "/encore/cardlist/?display=2&search=true&series=629001&sort=1",
               BASE + "/encore/cardlist/?display=3&search=true&series=629001&sort=1",
               # 公式プロモーションカード一覧（全プロモカード）
-              BASE + "/encore/cardlist/?search=true&series=629901"
+              BASE + "/encore/cardlist/?search=true&series=629901",
+              # 公式2弾カード一覧（通常・パラレル）
+              BASE + "/encore/cardlist/?search=true&series=629002",
+              BASE + "/encore/cardlist/?display=1&search=true&series=629002",
+              BASE + "/encore/cardlist/?display=2&search=true&series=629002",
+              BASE + "/encore/cardlist/?display=3&search=true&series=629002"
           }
 
           try:
@@ -267,7 +272,9 @@ jobs:
               "フューチャリングガール",
               "スパイシーアゲハ",
               "ドリーミークラウン",
-              "メープルリボン"
+              "メープルリボン",
+              "ハッピーレインボー",
+              "ロリゴシック"
           ]
 
           categories = [
@@ -524,6 +531,7 @@ jobs:
 
               base_code = cards[code].get("baseCode", code)
               is_parallel = bool(cards[code].get("parallel"))
+              set_name = "第2弾" if base_code.startswith("E2-") else "第1弾"
 
               # ---------------------------------------------
               # 既存 index.html の正確なデータを最優先
@@ -536,7 +544,7 @@ jobs:
                   item = {
                       "code": code,
                       "name": meta["name"] + ("（パラレル）" if is_parallel else ""),
-                      "set": "第1弾（パラレル）" if is_parallel else "第1弾",
+                      "set": set_name + "（パラレル）" if is_parallel else set_name,
                       "parallel": is_parallel,
                       "brand": meta["brand"],
                       "type": meta["type"],
@@ -585,7 +593,7 @@ jobs:
                   )
                   if is_parallel:
                       item["parallel"] = True
-                      item["set"] = "第1弾（パラレル）"
+                      item["set"] = set_name + "（パラレル）"
 
                   item["source"] = cards[code]["source"]
 
