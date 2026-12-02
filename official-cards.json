@@ -2121,7 +2121,7 @@
     },
     {
       "code": "EP-041_R",
-      "name": "しめョンーay295シ靖国           Oy",
+      "name": "レジェンダリーチェックリボン",
       "set": "第1弾",
       "parallel": false,
       "brand": "未設定",
@@ -2130,7 +2130,7 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-041_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
-      "metadataSource": "OCR"
+      "metadataSource": "manual-name"
     },
     {
       "code": "EP-042_PR",
