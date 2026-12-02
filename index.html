@@ -33,7 +33,7 @@ dialog{border:0;border-radius:20px;width:min(560px,92vw);padding:0;box-shadow:0 
 <div class="top"><div class="logo">Aikatsu <span>Encore</span> Card Manager <small style="font-size:10px;opacity:.55">確認版 v18</small></div><div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end"><button onclick="backupDlg.showModal()">⬇️ バックアップ</button><button onclick="openRestore()">⬆️ 復元</button><button class="primary" onclick="openAdd()">＋ カード追加</button><button onclick="openOfficialImport()">🌟 公式1弾を一括登録</button><button class="primary" onclick="applyOfficialMetadata()">✨ 公式データを反映</button><button onclick="createCoordsForExistingCards()">🧩 既存カードをコーデ化</button></div></div>
 <div class="search"><input id="q" placeholder="カード名・ブランド・弾数などで検索…" oninput="render()"><button onclick="resetFilters()">リセット</button></div>
 <div style="margin-top:8px;font-size:11px;color:var(--muted)">保存版 v5</div><div id="storageStatus" style="margin-top:8px;font-size:12px;color:var(--muted)">💾 保存方式を準備中…</div>
-<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button id="normalTab" class="primary" onclick="showView('normal')">通常一覧</button><button id="parallelTab" onclick="showView('parallel')">パラレル一覧</button><button id="coordsTab" onclick="showView('coords')">コーデ一覧</button><button onclick="toggleHeader()">⌃ 縮める</button><button id="cardSizeToggle" onclick="toggleCardSize()">🔎 小さく並べる</button><button onclick="removeNonOfficialCards()">🧹 公式外カードを削除</button></div>
+<div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><button id="normalTab" class="primary" onclick="showView('normal')">通常一覧</button><button id="parallelTab" onclick="showView('parallel')">パラレル一覧</button><button id="coordsTab" onclick="showView('coords')">コーデ一覧</button><button onclick="toggleHeader()">⌃ 縮める</button><button id="cardSizeToggle" onclick="toggleCardSize()">🔎 小さく並べる</button></div>
 </div></header>
 <main class="wrap">
 <div class="stats"><div class="stat">登録 <b id="count">0</b> 枚</div><div class="stat">表示 <b id="shown">0</b> 枚</div></div>
@@ -964,6 +964,7 @@ async function syncOfficialCards(){
 
     let added=0;
     let updatedCount=0;
+    const officialCodes=new Set(data.cards.map(item=>String(item.code||"")).filter(Boolean));
 
     for(const item of data.cards){
       const code=item.code;
@@ -1045,7 +1046,25 @@ async function syncOfficialCards(){
       added++;
     }
 
-    if(added>0||updatedCount>0){
+    // 公式一覧に存在しないカードを端末の保存データから自動削除
+    const obsolete=cards.filter(card=>!card.code||!officialCodes.has(String(card.code)));
+    if(obsolete.length){
+      const tx=db.transaction(STORE,"readwrite");
+      const store=tx.objectStore(STORE);
+      obsolete.forEach(card=>store.delete(card.id));
+      await new Promise((resolve,reject)=>{
+        tx.oncomplete=resolve;
+        tx.onerror=()=>reject(tx.error||new Error("公式外カードの削除に失敗しました"));
+        tx.onabort=()=>reject(tx.error||new Error("公式外カードの削除が中断されました"));
+      });
+      const obsoleteIds=new Set(obsolete.map(card=>card.id));
+      cards=cards.filter(card=>!obsoleteIds.has(card.id));
+      coords=coords.map(coord=>{const copy={...coord};["top","bottom","shoes","acc"].forEach(slot=>{if(obsoleteIds.has(copy[slot]))copy[slot]=null;});return copy;});
+      saveCoords();
+      console.log("公式一覧にないカードを自動削除:",obsolete.length,"枚");
+    }
+
+    if(added>0||updatedCount>0||obsolete.length){
       render();
       console.log("公式カード同期: 追加",added,"枚 / 情報更新",updatedCount,"枚");
     }
