@@ -186,25 +186,7 @@ jobs:
                           normal_image = IMAGE_BASE + base_code + ".webp"
                           if "card/" not in image_url:
                               continue
-                          is_parallel_image = any(marker in image_url.lower() for marker in ["parallel", "_p.", "_p_", "-p.", "-p_", "/p/"])
-                          if not is_parallel_image:
-                              cards.setdefault(base_code, {
-                                  "code": base_code,
-                                  "source": url
-                              })["image"] = image_url
-                              continue
-                          if image_url.split("?")[0].rstrip("/") == normal_image:
-                              continue
-                          if is_parallel_image:
-                              parallel_code = base_code + "_P"
-                              cards[parallel_code] = {
-                                  "code": parallel_code,
-                                  "baseCode": base_code,
-                                  "image": image_url,
-                                  "parallel": True,
-                                  "source": url
-                              }
-                              parallel_count += 1
+                          # 通常カードは下の通常画像URL、パラレルはHTML内の専用パターンから別途登録
                           break
 
                   # パラレル版は通常版と同じ番号なので、別IDとして取り込む
