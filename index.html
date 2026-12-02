@@ -930,7 +930,7 @@ async function removeNonOfficialCards(){
       alert("削除対象はありませんでした。登録カードはすべて現在の公式カード一覧に含まれています。");
       return;
     }
-    const names=targets.map(c=>"・"+(c.name||"名称未設定")+(c.code?" ["+c.code+"]":" [カード番号なし]")).join("\\n");
+    const names=targets.map(c=>"・"+(c.name||"名称未設定")+(c.code?" ["+c.code+"]":" [カード番号なし]")).join("\n");
     const ok=confirm("公式カード一覧（"+officialCodes.size+"種類）にないカードが "+targets.length+"枚 見つかりました。\\n\\n"+names+"\\n\\nこのカードを端末の保存データから削除します。所持状況・枚数も削除され、元に戻せません。先にバックアップを取ってください。\\n\\n削除してよいですか？");
     if(!ok) return;
     const tx=db.transaction(STORE,"readwrite");
@@ -943,7 +943,7 @@ async function removeNonOfficialCards(){
     });
     const removedIds=new Set(targets.map(c=>c.id));
     cards=cards.filter(c=>!removedIds.has(c.id));
-    coords=coords.filter(c=>!["top","bottom","shoes","acc"].some(slot=>removedIds.has(c[slot])));
+    coords=coords.map(c=>{const copy={...c};["top","bottom","shoes","acc"].forEach(slot=>{if(removedIds.has(copy[slot])) copy[slot]=null;});return copy;});
     saveCoords();
     render();
     renderCoords();
