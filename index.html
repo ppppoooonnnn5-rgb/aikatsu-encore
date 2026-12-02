@@ -943,7 +943,11 @@ async function syncOfficialCards(){
           ...existing,
           code:existing.code||code,
           parallel:!!item.parallel,
-          set:item.set||existing.set
+          set:item.set||existing.set,
+          // 公式カードリストで確認したノーブルリリィセレスの表面画像
+          image:code==="E2-40_ER"
+            ? OFFICIAL_CARD_IMAGE_BASE+code+"_p1.webp"
+            : existing.image
         };
         // 公式メタデータ由来のカードだけ、名称や属性も公式情報で更新
         if(item.metadataSource==="manual"||item.metadataSource==="manual-name"||item.metadataSource==="index.html"){
