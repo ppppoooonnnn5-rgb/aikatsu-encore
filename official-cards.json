@@ -1354,14 +1354,14 @@
     },
     {
       "code": "E2-40_ER",
-      "name": "ノーブルリリィセレス",
-      "set": "第2弾",
-      "parallel": false,
+      "name": "ノーブルリリィセレス（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
       "brand": "ロリゴシック",
       "type": "クール",
       "category": "フルコーデ",
       "rarity": "アンコールレア",
-      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-40_ER.webp",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-40_ER_p1.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/?display=2&search=true&series=629002",
       "metadataSource": "index.html"
     },
