@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:22:52.658349+00:00",
+  "updatedAt": "2026-12-07T09:19:08.058076+00:00",
   "sources": [
     "https://dcd.aikatsu.com/encore/",
     "https://dcd.aikatsu.com/encore/cardlist/",
@@ -1363,7 +1363,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-13_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-14_N",
@@ -1376,7 +1376,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-14_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-15_N",
@@ -1389,7 +1389,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-15_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-16_N",
@@ -1402,7 +1402,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-16_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-17_N",
@@ -1415,7 +1415,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-17_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-31_N",
@@ -1428,7 +1428,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-31_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-32_N",
@@ -1441,7 +1441,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-32_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-33_N",
@@ -1454,7 +1454,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-33_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-34_N",
@@ -1467,7 +1467,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-34_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-35_N",
@@ -1480,7 +1480,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-35_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-36_N",
@@ -1493,7 +1493,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-36_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-37_N",
@@ -1506,7 +1506,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-37_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-38_N",
@@ -1519,7 +1519,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-38_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-39_N",
@@ -1532,7 +1532,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-39_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-40_ER",
@@ -1662,7 +1662,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-55_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-56_N",
@@ -1675,7 +1675,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-56_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-57_N",
@@ -1688,7 +1688,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-57_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-58_N",
@@ -1740,7 +1740,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-61_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-62_N",
@@ -1753,7 +1753,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-62_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-63_N",
@@ -1766,7 +1766,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-63_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-66_PR",
@@ -1870,7 +1870,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-79_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-80_N",
@@ -1883,7 +1883,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-80_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-81_N",
@@ -1896,7 +1896,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-81_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-82_N",
@@ -1909,7 +1909,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-82_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-83_N",
@@ -1922,7 +1922,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-83_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-84_N",
@@ -1935,7 +1935,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-84_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     },
     {
       "code": "EP-001_N",
@@ -2494,7 +2494,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-076_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
-      "metadataSource": "official-name"
+      "metadataSource": "manual-name"
     }
   ]
 }
