@@ -555,7 +555,7 @@ jobs:
 
               base_code = cards[code].get("baseCode", code)
               is_parallel = bool(cards[code].get("parallel"))
-              set_name = "第2弾" if base_code.startswith("E2-") else "第1弾"
+              set_name = "第2弾" if base_code.startswith("E2-") or base_code == "EP-076_N" else "第1弾"
 
               # ---------------------------------------------
               # 既存 index.html の正確なデータを最優先
