@@ -646,7 +646,7 @@ jobs:
                   item = {
                       "code": code,
                       "name": "カード名確認中" + ("（パラレル）" if is_parallel else ""),
-                      "set": "第1弾（パラレル）" if is_parallel else "第1弾",
+                      "set": set_name + "（パラレル）" if is_parallel else set_name,
                       "parallel": is_parallel,
                       "brand": ocr["brand"],
                       "type": ocr["type"],
