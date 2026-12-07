@@ -582,6 +582,11 @@ jobs:
 
                   item = old_cards[code].copy()
 
+                  # OCR由来の不確かなカード名は引き継がず、文字化け表示を防ぐ
+                  if item.get("metadataSource") == "OCR":
+                      item["name"] = "カード名確認中"
+                      item["metadataSource"] = "name-pending"
+
                   item["code"] = code
                   item["image"] = (
                       item.get("image")
@@ -609,9 +614,11 @@ jobs:
 
                   ocr = read_new_card(base_code)
 
+                  # OCRの読み取り結果はカード名として採用しない
+                  # 正式名称が取得できるまでは確認中として登録する
                   item = {
                       "code": code,
-                      "name": ocr["name"] + ("（パラレル）" if is_parallel else ""),
+                      "name": "カード名確認中" + ("（パラレル）" if is_parallel else ""),
                       "set": "第1弾（パラレル）" if is_parallel else "第1弾",
                       "parallel": is_parallel,
                       "brand": ocr["brand"],
@@ -620,7 +627,7 @@ jobs:
                       "rarity": ocr["rarity"],
                       "image": cards[code].get("image", ocr["image"]),
                       "source": cards[code]["source"],
-                      "metadataSource": "OCR"
+                      "metadataSource": "name-pending"
                   }
 
                   new_count += 1
