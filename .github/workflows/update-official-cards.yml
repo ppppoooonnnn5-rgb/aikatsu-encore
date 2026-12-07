@@ -673,8 +673,15 @@ jobs:
           # 個別補正：ノーブルリリィセレスはパラレル一覧に分類する
           # =========================================================
 
+          # E2-40_ER と E2-40_ER_P1 は同じパラレル画像を指す旧・新ID。
+          # 正規IDの E2-40_ER_P1 だけを残し、二重登録を防ぐ。
+          output_cards = [
+              item for item in output_cards
+              if item.get("code") != "E2-40_ER"
+          ]
+
           for item in output_cards:
-              if item.get("code") == "E2-40_ER":
+              if item.get("code") == "E2-40_ER_P1":
                   item["name"] = "スノープリンセス(パラレル)"
                   item["set"] = "第2弾（パラレル）"
                   item["parallel"] = True
