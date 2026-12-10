@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:44:47.793367+00:00",
+  "updatedAt": "2026-12-10T12:13:02.271777+00:00",
   "sources": [
     "https://dcd.aikatsu.com/encore/",
     "https://dcd.aikatsu.com/encore/cardlist/",
@@ -1275,6 +1275,45 @@
       "metadataSource": "index.html"
     },
     {
+      "code": "E2-01_PR",
+      "name": "カード名確認中",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-01_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "name-pending"
+    },
+    {
+      "code": "E2-02_PR",
+      "name": "カード名確認中",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-02_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "name-pending"
+    },
+    {
+      "code": "E2-03_PR",
+      "name": "カード名確認中",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-03_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "name-pending"
+    },
+    {
       "code": "E2-04_R",
       "name": "スイートノスタルジックシャツ",
       "set": "第2弾",
@@ -1455,6 +1494,32 @@
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-17_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
       "metadataSource": "manual-name"
+    },
+    {
+      "code": "E2-19_PR",
+      "name": "カード名確認中",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-19_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "name-pending"
+    },
+    {
+      "code": "E2-20_PR",
+      "name": "カード名確認中",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-20_PR.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "name-pending"
     },
     {
       "code": "E2-21_R",
