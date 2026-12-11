@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T12:13:02.271777+00:00",
+  "updatedAt": "2026-12-11T08:46:51.536702+00:00",
   "sources": [
     "https://dcd.aikatsu.com/encore/",
     "https://dcd.aikatsu.com/encore/cardlist/",
@@ -1496,6 +1496,19 @@
       "metadataSource": "manual-name"
     },
     {
+      "code": "E2-18_ER",
+      "name": "カード名確認中",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "アンコールレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-18_ER.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "name-pending"
+    },
+    {
       "code": "E2-19_PR",
       "name": "カード名確認中",
       "set": "第2弾",
@@ -1780,6 +1793,19 @@
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-40_ER_p1.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
       "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-41_ER",
+      "name": "カード名確認中",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "アンコールレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-41_ER.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "name-pending"
     },
     {
       "code": "E2-42_PR",
@@ -2068,6 +2094,32 @@
       "metadataSource": "manual-name"
     },
     {
+      "code": "E2-64_ER",
+      "name": "カード名確認中",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "アンコールレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-64_ER.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "name-pending"
+    },
+    {
+      "code": "E2-65_ER",
+      "name": "カード名確認中",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "アンコールレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-65_ER.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "name-pending"
+    },
+    {
       "code": "E2-66_PR",
       "name": "トロピカルバスケットワンショルダー",
       "set": "第2弾",
@@ -2313,6 +2365,19 @@
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-84_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
       "metadataSource": "manual-name"
+    },
+    {
+      "code": "E2-85_ER",
+      "name": "カード名確認中",
+      "set": "第2弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "アンコールレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-85_ER.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "name-pending"
     },
     {
       "code": "EP-001_N",
@@ -2859,6 +2924,45 @@
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-042_PR.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
       "metadataSource": "manual-name"
+    },
+    {
+      "code": "EP-050_N",
+      "name": "カード名確認中",
+      "set": "第1弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "ノーマル",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-050_N.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
+      "metadataSource": "name-pending"
+    },
+    {
+      "code": "EP-051_N",
+      "name": "カード名確認中",
+      "set": "第1弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "ノーマル",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-051_N.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
+      "metadataSource": "name-pending"
+    },
+    {
+      "code": "EP-052_N",
+      "name": "カード名確認中",
+      "set": "第1弾",
+      "parallel": false,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "ノーマル",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-052_N.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
+      "metadataSource": "name-pending"
     },
     {
       "code": "EP-076_N",
