@@ -1276,7 +1276,7 @@
     },
     {
       "code": "E2-01_PR",
-      "name": "カード名確認中",
+      "name": "たまごっちスカイトップス",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1285,11 +1285,11 @@
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-01_PR.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-02_PR",
-      "name": "カード名確認中",
+      "name": "たまごっちスカイスカート",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1298,11 +1298,11 @@
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-02_PR.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-03_PR",
-      "name": "カード名確認中",
+      "name": "たまごっちスカイサンダル",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1311,7 +1311,7 @@
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-03_PR.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-04_R",
@@ -1367,7 +1367,7 @@
     },
     {
       "code": "E2-08_R",
-      "name": "カード名確認中",
+      "name": "エンジェリースタートップス",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1376,11 +1376,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-08_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-09_R",
-      "name": "カード名確認中",
+      "name": "エンジェリースタースカート",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1389,11 +1389,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-09_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-10_R",
-      "name": "カード名確認中",
+      "name": "エンジェリースターパンプス",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1402,7 +1402,7 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-10_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-11_R",
@@ -1497,7 +1497,7 @@
     },
     {
       "code": "E2-18_ER",
-      "name": "カード名確認中",
+      "name": "エンジェルアリス",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1506,11 +1506,11 @@
       "rarity": "アンコールレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-18_ER.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-19_PR",
-      "name": "カード名確認中",
+      "name": "たまごっちウォーターワンピース",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1519,11 +1519,11 @@
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-19_PR.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-20_PR",
-      "name": "カード名確認中",
+      "name": "たまごっちウォーターパンプス",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1532,11 +1532,11 @@
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-20_PR.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-21_R",
-      "name": "カード名確認中",
+      "name": "パイロットガールジャケット",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1545,11 +1545,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-21_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-22_R",
-      "name": "カード名確認中",
+      "name": "パイロットガールスカート",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1558,11 +1558,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-22_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-23_R",
-      "name": "カード名確認中",
+      "name": "パイロットガールブーツ",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1571,11 +1571,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-23_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-24_R",
-      "name": "カード名確認中",
+      "name": "パイロットガールアクセサリー",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1584,11 +1584,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-24_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-25_R",
-      "name": "カード名確認中",
+      "name": "ゴシックスタートップス",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1597,11 +1597,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-25_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-26_R",
-      "name": "カード名確認中",
+      "name": "ゴシックスタースカート",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1610,11 +1610,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-26_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-27_R",
-      "name": "カード名確認中",
+      "name": "ゴシックスターシューズ",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1623,11 +1623,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-27_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-28_R",
-      "name": "カード名確認中",
+      "name": "ダンススタートップス",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1636,11 +1636,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-28_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-29_R",
-      "name": "カード名確認中",
+      "name": "ダンススターショーパン",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1649,11 +1649,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-29_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-30_R",
-      "name": "カード名確認中",
+      "name": "ダンススターブーツ",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1662,7 +1662,7 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-30_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-31_N",
@@ -1796,7 +1796,7 @@
     },
     {
       "code": "E2-41_ER",
-      "name": "カード名確認中",
+      "name": "ソウルマリオネット",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1805,7 +1805,7 @@
       "rarity": "アンコールレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-41_ER.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-42_PR",
@@ -1900,7 +1900,7 @@
     },
     {
       "code": "E2-49_R",
-      "name": "カード名確認中",
+      "name": "グリッターバイオレットコルセット",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1909,11 +1909,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-49_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-50_R",
-      "name": "カード名確認中",
+      "name": "グリッターバイオレットスカート",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1922,11 +1922,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-50_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-51_R",
-      "name": "カード名確認中",
+      "name": "グリッターバイオレットサンダル",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1935,11 +1935,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-51_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-52_R",
-      "name": "カード名確認中",
+      "name": "サングリアスタートップス",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1948,11 +1948,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-52_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-53_R",
-      "name": "カード名確認中",
+      "name": "サングリアスタースカート",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1961,11 +1961,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-53_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-54_R",
-      "name": "カード名確認中",
+      "name": "サングリアスターブーツ",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -1974,7 +1974,7 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-54_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-55_N",
@@ -2095,7 +2095,7 @@
     },
     {
       "code": "E2-64_ER",
-      "name": "カード名確認中",
+      "name": "ローズガラスプリンセス",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -2104,11 +2104,11 @@
       "rarity": "アンコールレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-64_ER.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-65_ER",
-      "name": "カード名確認中",
+      "name": "羽衣プリンセス",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -2117,7 +2117,7 @@
       "rarity": "アンコールレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-65_ER.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-66_PR",
@@ -2212,7 +2212,7 @@
     },
     {
       "code": "E2-73_R",
-      "name": "カード名確認中",
+      "name": "ハッピーファンキーベスト",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -2221,11 +2221,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-73_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-74_R",
-      "name": "カード名確認中",
+      "name": "ハッピーファンキースカート",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -2234,11 +2234,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-74_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-75_R",
-      "name": "カード名確認中",
+      "name": "ハッピーファンキーブーツ",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -2247,11 +2247,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-75_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-76_R",
-      "name": "カード名確認中",
+      "name": "ヴィヴィッドスタートップス",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -2260,11 +2260,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-76_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-77_R",
-      "name": "カード名確認中",
+      "name": "ヴィヴィッドスタースカート",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -2273,11 +2273,11 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-77_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-78_R",
-      "name": "カード名確認中",
+      "name": "ヴィヴィッドスターサンダル",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -2286,7 +2286,7 @@
       "rarity": "レア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-78_R.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "E2-79_N",
@@ -2368,7 +2368,7 @@
     },
     {
       "code": "E2-85_ER",
-      "name": "カード名確認中",
+      "name": "クララキャロル",
       "set": "第2弾",
       "parallel": false,
       "brand": "未設定",
@@ -2377,7 +2377,7 @@
       "rarity": "アンコールレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-85_ER.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "EP-001_N",
@@ -2927,7 +2927,7 @@
     },
     {
       "code": "EP-050_N",
-      "name": "カード名確認中",
+      "name": "ジョイフルクリスマスドレス",
       "set": "第1弾",
       "parallel": false,
       "brand": "未設定",
@@ -2936,11 +2936,11 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-050_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "EP-051_N",
-      "name": "カード名確認中",
+      "name": "ジョイフルクリスマスブーツ",
       "set": "第1弾",
       "parallel": false,
       "brand": "未設定",
@@ -2949,11 +2949,11 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-051_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "EP-052_N",
-      "name": "カード名確認中",
+      "name": "ジョイフルクリスマスヘアコサージュ",
       "set": "第1弾",
       "parallel": false,
       "brand": "未設定",
@@ -2962,7 +2962,7 @@
       "rarity": "ノーマル",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/EP-052_N.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629901",
-      "metadataSource": "name-pending"
+      "metadataSource": "manual-name"
     },
     {
       "code": "EP-076_N",
