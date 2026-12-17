@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:37:46.239427+00:00",
+  "updatedAt": "2026-12-17T03:58:58.090104+00:00",
   "sources": [
     "https://dcd.aikatsu.com/encore/",
     "https://dcd.aikatsu.com/encore/cardlist/",
@@ -1509,6 +1509,19 @@
       "metadataSource": "manual-name"
     },
     {
+      "code": "E2-18_ER_P1",
+      "name": "エンジェルアリス（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "アンコールレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-18_ER_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
+      "metadataSource": "manual-name"
+    },
+    {
       "code": "E2-19_PR",
       "name": "たまごっちウォーターワンピース",
       "set": "第2弾",
@@ -1808,6 +1821,19 @@
       "metadataSource": "manual-name"
     },
     {
+      "code": "E2-41_ER_P1",
+      "name": "ソウルマリオネット（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "アンコールレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-41_ER_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
+      "metadataSource": "manual-name"
+    },
+    {
       "code": "E2-42_PR",
       "name": "ローズボンボントップス",
       "set": "第2弾",
@@ -1818,6 +1844,19 @@
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-42_PR.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-42_PR_P1",
+      "name": "ローズボンボントップス（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "スパイシーアゲハ",
+      "type": "セクシー",
+      "category": "トップス",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-42_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
       "metadataSource": "index.html"
     },
     {
@@ -1834,6 +1873,19 @@
       "metadataSource": "index.html"
     },
     {
+      "code": "E2-43_PR_P1",
+      "name": "ローズボンボンスカート（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "スパイシーアゲハ",
+      "type": "セクシー",
+      "category": "ボトムス",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-43_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
+      "metadataSource": "index.html"
+    },
+    {
       "code": "E2-44_PR",
       "name": "ローズボンボンブーツ",
       "set": "第2弾",
@@ -1847,6 +1899,19 @@
       "metadataSource": "index.html"
     },
     {
+      "code": "E2-44_PR_P1",
+      "name": "ローズボンボンブーツ（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "スパイシーアゲハ",
+      "type": "セクシー",
+      "category": "シューズ",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-44_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
+      "metadataSource": "index.html"
+    },
+    {
       "code": "E2-45_PR",
       "name": "ローズボンボンヘアコサージュ",
       "set": "第2弾",
@@ -1857,6 +1922,19 @@
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-45_PR.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-45_PR_P1",
+      "name": "ローズボンボンヘアコサージュ（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "スパイシーアゲハ",
+      "type": "セクシー",
+      "category": "アクセサリー",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-45_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
       "metadataSource": "index.html"
     },
     {
@@ -2107,6 +2185,19 @@
       "metadataSource": "manual-name"
     },
     {
+      "code": "E2-64_ER_P1",
+      "name": "ローズガラスプリンセス（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "アンコールレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-64_ER_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
+      "metadataSource": "manual-name"
+    },
+    {
       "code": "E2-65_ER",
       "name": "羽衣プリンセス",
       "set": "第2弾",
@@ -2117,6 +2208,19 @@
       "rarity": "アンコールレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-65_ER.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "manual-name"
+    },
+    {
+      "code": "E2-65_ER_P1",
+      "name": "羽衣プリンセス（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "アンコールレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-65_ER_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
       "metadataSource": "manual-name"
     },
     {
@@ -2133,6 +2237,19 @@
       "metadataSource": "index.html"
     },
     {
+      "code": "E2-66_PR_P1",
+      "name": "トロピカルバスケットワンショルダー（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "ハッピーレインボー",
+      "type": "ポップ",
+      "category": "トップス",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-66_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
+      "metadataSource": "index.html"
+    },
+    {
       "code": "E2-67_PR",
       "name": "トロピカルバスケットスカート",
       "set": "第2弾",
@@ -2143,6 +2260,19 @@
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-67_PR.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-67_PR_P1",
+      "name": "トロピカルバスケットスカート（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "ハッピーレインボー",
+      "type": "ポップ",
+      "category": "ボトムス",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-67_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
       "metadataSource": "index.html"
     },
     {
@@ -2159,6 +2289,19 @@
       "metadataSource": "index.html"
     },
     {
+      "code": "E2-68_PR_P1",
+      "name": "トロピカルバスケットシューズ（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "ハッピーレインボー",
+      "type": "ポップ",
+      "category": "シューズ",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-68_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
+      "metadataSource": "index.html"
+    },
+    {
       "code": "E2-69_PR",
       "name": "トロピカルバスケットカチューシャ",
       "set": "第2弾",
@@ -2169,6 +2312,19 @@
       "rarity": "プレミアムレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-69_PR.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "index.html"
+    },
+    {
+      "code": "E2-69_PR_P1",
+      "name": "トロピカルバスケットカチューシャ（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "ハッピーレインボー",
+      "type": "ポップ",
+      "category": "アクセサリー",
+      "rarity": "プレミアムレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-69_PR_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
       "metadataSource": "index.html"
     },
     {
@@ -2377,6 +2533,19 @@
       "rarity": "アンコールレア",
       "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-85_ER.webp",
       "source": "https://dcd.aikatsu.com/encore/cardlist/",
+      "metadataSource": "manual-name"
+    },
+    {
+      "code": "E2-85_ER_P1",
+      "name": "クララキャロル（パラレル）",
+      "set": "第2弾（パラレル）",
+      "parallel": true,
+      "brand": "未設定",
+      "type": "なし",
+      "category": "未設定",
+      "rarity": "アンコールレア",
+      "image": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-85_ER_p1.webp",
+      "source": "https://dcd.aikatsu.com/encore/cardlist/?search=true&series=629002",
       "metadataSource": "manual-name"
     },
     {
